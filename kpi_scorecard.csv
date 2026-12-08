@@ -1,0 +1,8 @@
+Metric,Definition,Calculation,Value
+Total Registered Users,Number of registered users,COUNT(user_id),3000.0
+Active Users,Unique users with valid post-signup transactions,COUNT(DISTINCT user_id),2716.0
+Active User Rate,Active users divided by registered users,Active users / registered users,90.53
+Total Transactions,Valid post-signup transactions,COUNT(txn_id),8263.0
+Total Transaction Value,Sum of valid transaction amounts,SUM(amount),10956778.0
+Average Transaction Value,Average valid transaction amount,SUM(amount) / COUNT(txn_id),1326.0
+Transactions per Active User,Average transactions per active user,Transactions / active users,3.04
