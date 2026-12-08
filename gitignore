@@ -1,0 +1,12 @@
+# Generated database
+*.db
+
+# Generated datasets
+users.csv
+transactions.csv
+experiment.csv
+
+# Python and notebook temporary files
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
